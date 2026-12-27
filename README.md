@@ -58,7 +58,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 | Part | What it does |
 |---|---|
-| [Birds Support](https://github.com/Jorl17/gtasa-birds-support) | Lets you use [Project Birds](https://www.patreon.com/c/MrRealistic) without MoonSDK and [MoonAdditions](https://github.com/THE-FYP/MoonAdditions). |
+| [Birds Support](https://github.com/Jorl17/gtasa-birds-support) | Lets you use [Project Birds](https://www.patreon.com/c/MrRealistic) without [MoonSDK](https://www.patreon.com/c/MrRealistic) and [MoonAdditions](https://github.com/THE-FYP/MoonAdditions). |
 | [Car Parts](https://github.com/Jorl17/gtasa-car-parts) | Adds more parts at TransFender for 24 cars that had few or none. |
 | [Deformation Guard](https://github.com/Jorl17/gtasa-deformation-guard) | Removes false dents from cars and limits how small they can get, with [Proper Vehicle Damage](https://www.patreon.com/jessica_natalia). |
 | [Nitro Refill](https://github.com/Jorl17/gtasa-nitro-refill) | Nitro never runs out. You can use every shot that you bought at once, one comes back every 5 minutes, and a bar shows how many are left. |
