@@ -61,7 +61,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 | [Birds Support](https://github.com/Jorl17/gtasa-birds-support) | Lets you use [Project Birds](https://www.patreon.com/c/MrRealistic) without MoonSDK and MoonAdditions. |
 | [Car Parts](https://github.com/Jorl17/gtasa-car-parts) | Adds more parts at TransFender for 24 cars that had few or none. |
 | [Deformation Guard](https://github.com/Jorl17/gtasa-deformation-guard) | Removes false dents from cars and limits how small they can get, with [Proper Vehicle Damage](https://www.patreon.com/jessica_natalia). |
-| [Nitro Refill](https://github.com/Jorl17/gtasa-nitro-refill) | Nitro never runs out. It refills after each shot, and a bar shows the charge. |
+| [Nitro Refill](https://github.com/Jorl17/gtasa-nitro-refill) | Nitro never runs out. You can use every shot that you bought at once, one comes back every 5 minutes, and a bar shows how many are left. |
 | [Ped Density](https://github.com/Jorl17/gtasa-ped-density) | Keeps the crowd of [Proper Ped Density](https://www.patreon.com/jessica_natalia/posts/proper-ped-179264324) out of cutscenes, and spreads the people outside the cities. |
 | [Scene Traffic](https://github.com/Jorl17/gtasa-scene-traffic) | Keeps the cars of SA-TrafficEnhanced out of cutscenes, and makes the traffic fit the place and the hour. |
 | [Jolt Shots](https://github.com/Jorl17/gtasa-jolt-shots) | Shots and punches also hit people who are falling or lying down with [Jolt Physics](https://www.patreon.com/MrRealistic/posts/gta-trilogy-jolt-173433395). |
@@ -108,7 +108,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## Changed mods of other people
 
-I changed one mod whose licence allows it: [Alek's DualSense SA](https://github.com/Alexgg1014/aleks-dualsense-sa) by Alexgg1014, under the MIT licence. My version adds haptics over Bluetooth, the vehicle controls of the Definitive Edition, controls for shooting from a car, and L1 and R1 for the rudders of aircraft. The link leads to the original.
+I changed one mod whose licence allows it: [Alek's DualSense SA](https://github.com/Alexgg1014/aleks-dualsense-sa) by Alexgg1014, under the MIT licence. [My version](https://github.com/Jorl17/aleks-dualsense-sa) adds haptics over Bluetooth, the vehicle controls of the Definitive Edition, controls for shooting from a car, and L1 and R1 for the rudders of aircraft. The link leads to the original.
 
 Mods without a free licence are changed only in memory while the game runs, with Mod Patches.
 
