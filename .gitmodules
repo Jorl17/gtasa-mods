@@ -1,0 +1,141 @@
+[submodule "mods/gtasa-beat-sync"]
+	path = mods/gtasa-beat-sync
+	url = https://github.com/Jorl17/gtasa-beat-sync.git
+[submodule "mods/gtasa-building-marks"]
+	path = mods/gtasa-building-marks
+	url = https://github.com/Jorl17/gtasa-building-marks.git
+[submodule "mods/gtasa-car-parts"]
+	path = mods/gtasa-car-parts
+	url = https://github.com/Jorl17/gtasa-car-parts.git
+[submodule "mods/gtasa-christmas"]
+	path = mods/gtasa-christmas
+	url = https://github.com/Jorl17/gtasa-christmas.git
+[submodule "mods/gtasa-cutscene-start"]
+	path = mods/gtasa-cutscene-start
+	url = https://github.com/Jorl17/gtasa-cutscene-start.git
+[submodule "mods/gtasa-deformation-guard"]
+	path = mods/gtasa-deformation-guard
+	url = https://github.com/Jorl17/gtasa-deformation-guard.git
+[submodule "mods/gtasa-door-guard"]
+	path = mods/gtasa-door-guard
+	url = https://github.com/Jorl17/gtasa-door-guard.git
+[submodule "mods/gtasa-dry-rooms"]
+	path = mods/gtasa-dry-rooms
+	url = https://github.com/Jorl17/gtasa-dry-rooms.git
+[submodule "mods/gtasa-explosion-list"]
+	path = mods/gtasa-explosion-list
+	url = https://github.com/Jorl17/gtasa-explosion-list.git
+[submodule "mods/gtasa-fast-settings"]
+	path = mods/gtasa-fast-settings
+	url = https://github.com/Jorl17/gtasa-fast-settings.git
+[submodule "mods/gtasa-file-guard"]
+	path = mods/gtasa-file-guard
+	url = https://github.com/Jorl17/gtasa-file-guard.git
+[submodule "mods/gtasa-freeze-frame"]
+	path = mods/gtasa-freeze-frame
+	url = https://github.com/Jorl17/gtasa-freeze-frame.git
+[submodule "mods/gtasa-ghost-arms"]
+	path = mods/gtasa-ghost-arms
+	url = https://github.com/Jorl17/gtasa-ghost-arms.git
+[submodule "mods/gtasa-grass-guard"]
+	path = mods/gtasa-grass-guard
+	url = https://github.com/Jorl17/gtasa-grass-guard.git
+[submodule "mods/gtasa-interiors-patch"]
+	path = mods/gtasa-interiors-patch
+	url = https://github.com/Jorl17/gtasa-interiors-patch.git
+[submodule "mods/gtasa-jolt-birds"]
+	path = mods/gtasa-jolt-birds
+	url = https://github.com/Jorl17/gtasa-jolt-birds.git
+[submodule "mods/gtasa-jolt-shots"]
+	path = mods/gtasa-jolt-shots
+	url = https://github.com/Jorl17/gtasa-jolt-shots.git
+[submodule "mods/gtasa-map-icons"]
+	path = mods/gtasa-map-icons
+	url = https://github.com/Jorl17/gtasa-map-icons.git
+[submodule "mods/gtasa-mirror-clip"]
+	path = mods/gtasa-mirror-clip
+	url = https://github.com/Jorl17/gtasa-mirror-clip.git
+[submodule "mods/gtasa-mod-patches"]
+	path = mods/gtasa-mod-patches
+	url = https://github.com/Jorl17/gtasa-mod-patches.git
+[submodule "mods/gtasa-moonloader-device"]
+	path = mods/gtasa-moonloader-device
+	url = https://github.com/Jorl17/gtasa-moonloader-device.git
+[submodule "mods/gtasa-movement-speed"]
+	path = mods/gtasa-movement-speed
+	url = https://github.com/Jorl17/gtasa-movement-speed.git
+[submodule "mods/gtasa-nitro-refill"]
+	path = mods/gtasa-nitro-refill
+	url = https://github.com/Jorl17/gtasa-nitro-refill.git
+[submodule "mods/gtasa-ped-density"]
+	path = mods/gtasa-ped-density
+	url = https://github.com/Jorl17/gtasa-ped-density.git
+[submodule "mods/gtasa-radio-boost"]
+	path = mods/gtasa-radio-boost
+	url = https://github.com/Jorl17/gtasa-radio-boost.git
+[submodule "mods/gtasa-recorder"]
+	path = mods/gtasa-recorder
+	url = https://github.com/Jorl17/gtasa-recorder.git
+[submodule "mods/gtasa-rifle-flash"]
+	path = mods/gtasa-rifle-flash
+	url = https://github.com/Jorl17/gtasa-rifle-flash.git
+[submodule "mods/gtasa-save-anywhere"]
+	path = mods/gtasa-save-anywhere
+	url = https://github.com/Jorl17/gtasa-save-anywhere.git
+[submodule "mods/gtasa-save-slot"]
+	path = mods/gtasa-save-slot
+	url = https://github.com/Jorl17/gtasa-save-slot.git
+[submodule "mods/gtasa-script-guard"]
+	path = mods/gtasa-script-guard
+	url = https://github.com/Jorl17/gtasa-script-guard.git
+[submodule "mods/gtasa-settings-menu"]
+	path = mods/gtasa-settings-menu
+	url = https://github.com/Jorl17/gtasa-settings-menu.git
+[submodule "mods/gtasa-shader-guard"]
+	path = mods/gtasa-shader-guard
+	url = https://github.com/Jorl17/gtasa-shader-guard.git
+[submodule "mods/gtasa-shader-prep"]
+	path = mods/gtasa-shader-prep
+	url = https://github.com/Jorl17/gtasa-shader-prep.git
+[submodule "mods/gtasa-sound-axes"]
+	path = mods/gtasa-sound-axes
+	url = https://github.com/Jorl17/gtasa-sound-axes.git
+[submodule "mods/gtasa-strap-models"]
+	path = mods/gtasa-strap-models
+	url = https://github.com/Jorl17/gtasa-strap-models.git
+[submodule "mods/gtasa-texture-guard"]
+	path = mods/gtasa-texture-guard
+	url = https://github.com/Jorl17/gtasa-texture-guard.git
+[submodule "mods/gtasa-thin-fences"]
+	path = mods/gtasa-thin-fences
+	url = https://github.com/Jorl17/gtasa-thin-fences.git
+[submodule "mods/gtasa-weapon-reach"]
+	path = mods/gtasa-weapon-reach
+	url = https://github.com/Jorl17/gtasa-weapon-reach.git
+[submodule "mods/gtasa-hdr-output"]
+	path = mods/gtasa-hdr-output
+	url = https://github.com/Jorl17/gtasa-hdr-output.git
+[submodule "mods/gtasa-lock-on-aim"]
+	path = mods/gtasa-lock-on-aim
+	url = https://github.com/Jorl17/gtasa-lock-on-aim.git
+[submodule "mods/gtasa-scene-traffic"]
+	path = mods/gtasa-scene-traffic
+	url = https://github.com/Jorl17/gtasa-scene-traffic.git
+[submodule "mods/gtasa-proper-filters"]
+	path = mods/gtasa-proper-filters
+	url = https://github.com/Jorl17/gtasa-proper-filters.git
+[submodule "mods/gtasa-proper-nr-bridge"]
+	path = mods/gtasa-proper-nr-bridge
+	url = https://github.com/Jorl17/gtasa-proper-nr-bridge.git
+[submodule "mods/gtasa-anim-guard"]
+	path = mods/gtasa-anim-guard
+	url = https://github.com/Jorl17/gtasa-anim-guard.git
+[submodule "mods/gtasa-anim-watch"]
+	path = mods/gtasa-anim-watch
+	url = https://github.com/Jorl17/gtasa-anim-watch.git
+[submodule "mods/gtasa-walk-in-rooms"]
+	path = mods/gtasa-walk-in-rooms
+	url = https://github.com/Jorl17/gtasa-walk-in-rooms.git
+[submodule "mods/gtasa-birds-support"]
+	path = mods/gtasa-birds-support
+	url = https://github.com/Jorl17/gtasa-birds-support.git
