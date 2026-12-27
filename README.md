@@ -108,7 +108,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## Changed mods of other people
 
-I changed one mod whose licence allows it: [Alek's DualSense SA](https://github.com/Alexgg1014/aleks-dualsense-sa) by Alexgg1014, under the MIT licence. [My version](https://github.com/Jorl17/aleks-dualsense-sa) adds haptics over Bluetooth, the vehicle controls of the Definitive Edition, controls for shooting from a car, and L1 and R1 for the rudders of aircraft. The link leads to the original.
+I changed one mod whose licence allows it: [Alek's DualSense SA](https://github.com/Alexgg1014/aleks-dualsense-sa) by Alexgg1014, under the MIT licence. [My version](https://github.com/Jorl17/aleks-dualsense-sa) adds haptics over Bluetooth, the vehicle controls of the Definitive Edition, controls for shooting from a car, and L1 and R1 for the rudders of aircraft.
 
 Mods without a free licence are changed only in memory while the game runs, with Mod Patches.
 
