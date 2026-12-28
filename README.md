@@ -4,7 +4,7 @@ This is my custom mod set for GTA San Andreas, the way in which I play the game.
 
 **The largest part is [Walk-in Rooms](https://github.com/Jorl17/gtasa-walk-in-rooms):** 219 buildings that you can walk into, with people who live and work there. [See the list of places](https://github.com/Jorl17/gtasa-walk-in-rooms/blob/main/PLACES.md).
 
-Each part is a repository of its own, and you can use most of them alone. The mods by other people are not here, because they belong to their authors. Each part lists the mods that it needs, with their versions and links.
+Each part is a separate repository, and you can use most of them alone. The mods by other people are not here, because they belong to their authors. Each part lists the mods that it needs, with their versions and links.
 
 ## What you need
 
@@ -15,11 +15,11 @@ Each part is a repository of its own, and you can use most of them alone. The mo
 
 ## Install
 
-1. Choose a part from the lists below and open its page.
+1. Choose a part from the lists below and open the page.
 2. Follow the steps under "Install" there. For most parts, you build the add-on with one command and copy it into a new folder in `modloader`.
 3. Start the game. Most parts write a log file next to the add-on, which shows whether it works.
 
-To remove a part, delete its folder.
+To remove a part, delete the folder.
 
 To get the source of all parts at once:
 
@@ -79,18 +79,18 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 | [Radio Boost](https://github.com/Jorl17/gtasa-radio-boost) | Makes the radio louder than the maximum of the game, without distortion. |
 | [Sound Axes](https://github.com/Jorl17/gtasa-sound-axes) | Fixes the direction and distance of sounds when several mods play 3D sound. |
 | [Beat Sync](https://github.com/Jorl17/gtasa-beat-sync) | Fixes the timing of the first moves in the lowrider and dance contests. |
-| [Cutscene Start](https://github.com/Jorl17/gtasa-cutscene-start) | Lets a cutscene wait until the game runs smoothly, so you do not miss its beginning. |
+| [Cutscene Start](https://github.com/Jorl17/gtasa-cutscene-start) | A cutscene waits until the game runs smoothly, so you do not miss the beginning. |
 
 ### Crashes, saves and speed
 
 | Part | What it does |
 |---|---|
 | [Script Guard](https://github.com/Jorl17/gtasa-script-guard) | Prevents crashes when a script uses a person, car or object that no longer exists. |
-| [Animation Guard](https://github.com/Jorl17/gtasa-anim-guard) | Fixes a crash when a person or an object loses its last animation. |
+| [Animation Guard](https://github.com/Jorl17/gtasa-anim-guard) | No more crash when the last animation of a person or an object is removed. |
 | [Shader Guard](https://github.com/Jorl17/gtasa-shader-guard) | Fixes a crash in `d3dx9_43.dll` once the game uses more than 2 GB of memory. |
 | [Texture Guard](https://github.com/Jorl17/gtasa-texture-guard) | Fixes a crash at `0x7FDCFC` with [Proper Shaders](https://www.patreon.com/djjr) and [Weapons on Straps](https://libertycity.net/files/gta-san-andreas/250956-weapons-on-straps-and-in-holster-on-cj.html). |
 | [Grass Guard](https://github.com/Jorl17/gtasa-grass-guard) | Fixes a crash in the grass of [Proper Shaders](https://www.patreon.com/djjr) shortly after you load a game. |
-| [File Guard](https://github.com/Jorl17/gtasa-file-guard) | Prevents a crash when the game cannot open one of its files for a moment. |
+| [File Guard](https://github.com/Jorl17/gtasa-file-guard) | No more crash when a file of the game cannot be opened for a moment. |
 | [Save Slot](https://github.com/Jorl17/gtasa-save-slot) | Protects saves: the data of scripts goes to the right save, the game does not save during a mission, and icons of houses are not saved twice. |
 | [Explosion List](https://github.com/Jorl17/gtasa-explosion-list) | Makes explosion effects work again with a higher limit in [Open Limit Adjuster](https://github.com/GTAmodding/III.VC.SA.LimitAdjuster). |
 | [MoonLoader Device](https://github.com/Jorl17/gtasa-moonloader-device) | Lets you use [MoonLoader](https://www.blast.hk/moonloader/) together with the upscaler of [Proper Shaders](https://www.patreon.com/djjr). |
