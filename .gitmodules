@@ -118,6 +118,9 @@
 [submodule "mods/gtasa-lock-on-aim"]
 	path = mods/gtasa-lock-on-aim
 	url = https://github.com/Jorl17/gtasa-lock-on-aim.git
+[submodule "mods/gtasa-saved-resolution"]
+	path = mods/gtasa-saved-resolution
+	url = https://github.com/Jorl17/gtasa-saved-resolution.git
 [submodule "mods/gtasa-scene-traffic"]
 	path = mods/gtasa-scene-traffic
 	url = https://github.com/Jorl17/gtasa-scene-traffic.git

@@ -91,6 +91,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 | [Texture Guard](https://github.com/Jorl17/gtasa-texture-guard) | Fixes a crash at `0x7FDCFC` with [Proper Shaders](https://www.patreon.com/djjr) and [Weapons on Straps](https://libertycity.net/files/gta-san-andreas/250956-weapons-on-straps-and-in-holster-on-cj.html). |
 | [Grass Guard](https://github.com/Jorl17/gtasa-grass-guard) | Fixes a crash in the grass of [Proper Shaders](https://www.patreon.com/djjr) shortly after you load a game. |
 | [File Guard](https://github.com/Jorl17/gtasa-file-guard) | No more crash when a file of the game cannot be opened for a moment. |
+| [Saved Resolution](https://github.com/Jorl17/gtasa-saved-resolution) | Keeps your resolution when the list of resolutions in Windows changes, so the game still starts. |
 | [Save Slot](https://github.com/Jorl17/gtasa-save-slot) | Protects saves: the data of scripts goes to the right save, the game does not save during a mission, and icons of houses are not saved twice. |
 | [Explosion List](https://github.com/Jorl17/gtasa-explosion-list) | Makes explosion effects work again with a higher limit in [Open Limit Adjuster](https://github.com/GTAmodding/III.VC.SA.LimitAdjuster). |
 | [MoonLoader Device](https://github.com/Jorl17/gtasa-moonloader-device) | Lets you use [MoonLoader](https://www.blast.hk/moonloader/) together with the upscaler of [Proper Shaders](https://www.patreon.com/djjr). |
