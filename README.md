@@ -112,10 +112,6 @@ I changed one mod whose licence allows it: [Alek's DualSense SA](https://github.
 
 Mods without a free licence are changed only in memory while the game runs, with [Mod Patches](https://github.com/Jorl17/gtasa-mod-patches).
 
-## Related
-
-For Vice City, look at [reVC with DualSense support](https://github.com/1094767056/reVC). It is not my work, and I changed nothing in it.
-
 ## Licence
 
 GNU General Public License, version 3, see [LICENSE](LICENSE). GTA San Andreas belongs to Rockstar Games, and the other mods belong to their authors. This project has no connection to them.
